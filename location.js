@@ -142,7 +142,7 @@ async function getLongiAndLati(nameOfCity) {
 function cre() {
     const credit = landing;
     let content = document.createElement('div');
-    content.textContent = "Made By Sudhanshu Shekhar From BHU";
+    content.textContent = "Made By Devendra Mandloi From IIIT Una";
     credit.insertAdjacentElement('afterend', content);
     content.setAttribute("style","font-family:Courier New; margin-top:1rem;")
 }
